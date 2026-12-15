@@ -1,0 +1,25 @@
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Common generated files and dependencies
+node_modules/
+dist/
+build/
+target/
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+*.class
